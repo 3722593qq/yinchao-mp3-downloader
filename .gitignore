@@ -1,0 +1,31 @@
+# Node
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Windows / macOS / 编辑器
+Thumbs.db
+.DS_Store
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# 构建产物
+dist/
+*.zip
+*.crx
+
+# 本地配置与密钥（永远不要提交）
+*.pem
+*.key
+.env
+.env.*
+secrets/
+credentials.json

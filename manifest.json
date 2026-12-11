@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "音潮 MP3 下载器",
+  "short_name": "音潮下载器",
+  "version": "1.0.0",
+  "minimum_chrome_version": "110",
+  "description": "读取音潮在线登录态，列出你创作的歌曲，自动枚举所有音源并下载最高音质的 MP3。仅供学习交流使用。",
+  "permissions": ["downloads", "scripting", "storage"],
+  "host_permissions": [
+    "https://web.yinchaoyongxian.com/*",
+    "https://app.yinchaoyongxian.com/*",
+    "https://cdn.yinchaoyongxian.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "音潮 MP3 下载器",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.yinchaoyongxian.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
